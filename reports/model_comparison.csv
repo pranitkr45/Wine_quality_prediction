@@ -1,0 +1,6 @@
+model,accuracy,precision,recall,f1,roc_auc
+XGBoost,0.765,0.821,0.716,0.765,0.808
+Logistic Regression,0.74,0.792,0.697,0.741,0.816
+Random Forest,0.735,0.784,0.697,0.738,0.806
+Gradient Boosting,0.735,0.784,0.697,0.738,0.831
+Random Forest (tuned),0.725,0.762,0.706,0.733,0.811
