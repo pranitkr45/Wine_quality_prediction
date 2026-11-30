@@ -7,3 +7,6 @@ venv/
 .idea/
 .vscode/
 data/processed/
+venv/ 
+__pycache__/ 
+*.pyc
